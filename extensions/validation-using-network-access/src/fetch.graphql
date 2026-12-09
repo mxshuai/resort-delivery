@@ -1,0 +1,14 @@
+query FetchInput {
+  cart {
+    buyerIdentity {
+      email
+      isAuthenticated
+    }
+    cost {
+      totalAmount {
+        amount
+        currencyCode
+      }
+    }
+  }
+}
